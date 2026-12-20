@@ -16,6 +16,7 @@ import subprocess
 import json
 import os
 
+
 SCHEME_VERSION = "https://raw.githubusercontent.com/xgui4/LCE-Qt-Launcher/refs/heads/dev/schemas/x-application-lce_inst_config.json"
 
 
@@ -95,7 +96,7 @@ _DEFAULT_INSTALLATION_PATH = "{appInstancePath}/default"
 _DEFAULT_USERNAME = "Steve"
 _DEFAULT_ARCHIVE_FILE = "Release.zip"
 _DEFAULT_EXE_NAME = "Release/Minecraft.Client.exe"
-_DEFAULT_REPO_URL = "https://bucket.ibatv.xyz/neolegacy/Release.zip"
+_DEFAULT_REPO_URL = "https://git.neolegacy.dev/neoStudiosLCE/neoLegacy/releases/download/v1.2.1b/neoLegacyWindows64.zip"
 _DEFAULT_INST_SOURCE = InstanceSource.DIRECT_DOWNLOAD
 _DEFAULT_INST_SOURCE_STRING = "InstanceSource.DIRECT_DOWNLOAD"
 _DEFAULT_IMAGE = ":/assets/minecraft.png"

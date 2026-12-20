@@ -31,12 +31,12 @@ def clone_repo(repo_url: str, path: str, appData: AppData) -> None:
         appData (AppData): _description_
     """
     # if verify_git_installation("git --version"):
-        # subprocess.run(["git", "clone", repo_url, path], cwd=appData.appDataDirs[0])
+    # subprocess.run(["git", "clone", repo_url, path], cwd=appData.appDataDirs[0])
     subprocess.run(["git", "clone", repo_url, path], cwd=appData.appDataDirs[0])
     # else:
     #     repo_url = repo_url.replace(".git", DEFAULT_DATA_ZIP_URL)
     #     subprocess.run(f"curl {repo_url} -o repository.zip", cwd=appData.appDataDirs[0])
-        
+
 
 def update_repo(appData: AppData) -> None:
     """_summary_ #TODO DO the docstring
