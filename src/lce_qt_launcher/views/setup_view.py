@@ -4,6 +4,7 @@ from PySide6.QtWidgets import QMessageBox, QWizard
 
 from PySide6.QtGui import QPixmap
 
+from lce_qt_launcher.models.pref import UserPref
 from lce_qt_launcher.ui_setup import Ui_LCE_Qt_Launcher_Wizard
 from lce_qt_launcher.models.app_data import AppData
 import lce_qt_launcher.managers.git_manager as git_manager
@@ -16,7 +17,7 @@ class SetupView(QWizard):
         QDialog (_type_): _description_ inherited from QDialog
     """
 
-    def __init__(self, appData: AppData) -> None:
+    def __init__(self, appData: AppData, userPref : UserPref) -> None:
         super().__init__()
         self.ui_dialog: Ui_LCE_Qt_Launcher_Wizard = Ui_LCE_Qt_Launcher_Wizard()
         self.dialog: QWizard = QWizard()
@@ -31,12 +32,10 @@ class SetupView(QWizard):
 
         icon_pixmap = QPixmap(":/assets/jigsaw-ico.png")
         watermark = QPixmap(":/assets/watermark.png")
-        # banner = QPixmap(":/assets/banner.png")
         background_pixmap = QPixmap(":/assets/background.png")
 
         self.dialog.setPixmap(QWizard.WizardPixmap.LogoPixmap, icon_pixmap)
         self.dialog.setPixmap(QWizard.WizardPixmap.WatermarkPixmap, watermark)
-        # self.dialog.setPixmap(QWizard.WizardPixmap.BannerPixmap, banner)
         self.dialog.setPixmap(QWizard.WizardPixmap.BackgroundPixmap, background_pixmap)
 
         def generate_config() -> None:
@@ -49,7 +48,11 @@ class SetupView(QWizard):
                 f"Data Source : {dataSource}\nUsername : {username}",
             ).exec()
 
-            git_manager.clone_repo(dataSource, "data", appData)
+            if not appData.is_data_installed() :
+                git_manager.clone_repo(dataSource, "data", appData)
+
+            userPref.setUsernamePref(username)
+            userPref.sync()
 
         self.dialog.finished.connect(generate_config)
 

@@ -142,7 +142,7 @@
               <pixmap resource="../res.qrc">:/assets/minecraft.png</pixmap>
              </property>
              <property name="alignment">
-              <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+              <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignVCenter</set>
              </property>
             </widget>
            </item>
@@ -372,14 +372,14 @@
                     <string>Confirm Changes</string>
                    </property>
                    <property name="icon">
-                    <iconset theme="document-send"/>
+                    <iconset theme="mail-mark-notjunk"/>
                    </property>
                   </widget>
                  </item>
                  <item row="22" column="1">
                   <widget class="QPushButton" name="openInstanceEditor">
                    <property name="enabled">
-                    <bool>true</bool>
+                    <bool>false</bool>
                    </property>
                    <property name="text">
                     <string>Open Instances Editor (Experimental)</string>
@@ -525,7 +525,7 @@
                 </sizepolicy>
                </property>
                <property name="text">
-                <string>Setting (Experimental)</string>
+                <string>Settings</string>
                </property>
                <property name="icon">
                 <iconset theme="preferences-system"/>
@@ -688,7 +688,7 @@
              <widget class="QWebEngineView" name="marketplacesWebsiteEngine">
               <property name="url">
                <url>
-                <string>https://lce-hub.github.io/piston/</string>
+                <string>http://lcehub.org/piston/</string>
                </url>
               </property>
              </widget>
@@ -725,31 +725,19 @@
   </widget>
   <widget class="QStatusBar" name="statusbar"/>
   <widget class="QMenuBar" name="menubar">
-   <property name="geometry">
-    <rect>
-     <x>0</x>
-     <y>0</y>
-     <width>1205</width>
-     <height>29</height>
-    </rect>
-   </property>
    <widget class="QMenu" name="menuFile">
     <property name="title">
      <string>File</string>
     </property>
-    <widget class="QMenu" name="menuCreate_New_Instance">
-     <property name="enabled">
-      <bool>false</bool>
-     </property>
+    <widget class="QMenu" name="menuGenerate_New_Instance">
      <property name="title">
-      <string>Create New Instance</string>
+      <string>Generate New Instance</string>
      </property>
-     <addaction name="actionCreateWithTemplate"/>
-     <addaction name="actionCreateWithNoTemplate"/>
+     <addaction name="actionEmpty_Instance"/>
     </widget>
     <addaction name="actionSave"/>
     <addaction name="actionImport_Instance"/>
-    <addaction name="menuCreate_New_Instance"/>
+    <addaction name="menuGenerate_New_Instance"/>
     <addaction name="actionExport"/>
     <addaction name="actionSetting"/>
     <addaction name="actionUpdate"/>
@@ -1040,7 +1028,7 @@
     <iconset theme="preferences-system"/>
    </property>
    <property name="text">
-    <string>Setting (Experimental)</string>
+    <string>Settings</string>
    </property>
   </action>
   <action name="actionInstance_Editor">
@@ -1072,8 +1060,11 @@
    <property name="enabled">
     <bool>true</bool>
    </property>
+   <property name="icon">
+    <iconset theme="preferences-system"/>
+   </property>
    <property name="text">
-    <string>Setting (Experiment)</string>
+    <string>Settings</string>
    </property>
   </action>
   <action name="actionSetting_3">
@@ -1084,7 +1075,7 @@
     <iconset theme="preferences-system"/>
    </property>
    <property name="text">
-    <string>Setting (Experiment)</string>
+    <string>Settings</string>
    </property>
   </action>
   <action name="actionView_LCE_Qt_Launcher">
@@ -1235,6 +1226,11 @@
    </property>
    <property name="text">
     <string>Sync Instances Data</string>
+   </property>
+  </action>
+  <action name="actionEmpty_Instance">
+   <property name="text">
+    <string>Empty Instance</string>
    </property>
   </action>
  </widget>

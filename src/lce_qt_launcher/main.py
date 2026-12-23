@@ -58,7 +58,7 @@ def main() -> None:
     appContext: AppContext = AppContext(appData)
     sys_man: SystemManager = appContext.sys_man
 
-    if "--disable-system-qt-plugins" not in sys.argv:
+    if "--no-system-qt-plugins" not in sys.argv:
         sys_man.adapt_qt_system_theme()
 
     userPref: UserPref = appContext.userPref

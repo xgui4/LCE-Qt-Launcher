@@ -33,6 +33,7 @@ dev = [
 lce-qt-launcher = "lce_qt_launcher.main:main"
 lce-mod-manager = "lce_qt_launcher.managers.mod_manager:main"
 lce-steam-manager = "lce_qt_launcher.managers.steam_manager:main"
+setup = "lce_qt_launcher.setup:main"
 
 [project.urls]
 Repository = "https://github.com/xgui4/LCE-QT-Launcher"

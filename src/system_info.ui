@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>LCE Qt Launcher - System Info </string>
+   <string>LCE Qt Launcher - System Info</string>
   </property>
   <property name="windowIcon">
    <iconset theme="emblem-system" resource="../res.qrc">
