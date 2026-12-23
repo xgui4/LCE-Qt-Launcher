@@ -31,7 +31,7 @@
     <string>LCE Qt Launcher Setup</string>
    </property>
    <property name="subTitle">
-    <string>Alpha 0.0.21a4</string>
+    <string>nightly</string>
    </property>
    <attribute name="pageId">
     <string notr="true">0</string>

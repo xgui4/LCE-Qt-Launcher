@@ -30,7 +30,7 @@
       <item row="15" column="0">
        <widget class="QCheckBox" name="developperModeDheckBox">
         <property name="enabled">
-         <bool>true</bool>
+         <bool>false</bool>
         </property>
         <property name="font">
          <font>
@@ -51,7 +51,7 @@
          <enum>Qt::LayoutDirection::LeftToRight</enum>
         </property>
         <property name="text">
-         <string>Developper Mode</string>
+         <string>Developper Mode (coming soon)</string>
         </property>
         <property name="icon">
          <iconset theme="QIcon::ThemeIcon::Computer"/>
@@ -72,6 +72,9 @@
       </item>
       <item row="12" column="0">
        <widget class="QCheckBox" name="accesibilitycheckBox">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
         <property name="font">
          <font>
           <bold>true</bold>
@@ -90,7 +93,7 @@
          <enum>Qt::LayoutDirection::LeftToRight</enum>
         </property>
         <property name="text">
-         <string>Acccesible Mode </string>
+         <string>Acccesible Mode (coming soon)</string>
         </property>
         <property name="icon">
          <iconset theme="preferences-desktop-accessibility"/>
@@ -99,13 +102,16 @@
       </item>
       <item row="5" column="0">
        <widget class="QLabel" name="themesComboBoxLabel">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
         <property name="font">
          <font>
           <bold>true</bold>
          </font>
         </property>
         <property name="text">
-         <string>Themes</string>
+         <string>Themes (broken)</string>
         </property>
        </widget>
       </item>
@@ -145,7 +151,7 @@
          <pixmap resource="../res.qrc">:/assets/gear.gif</pixmap>
         </property>
         <property name="alignment">
-         <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+         <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignVCenter</set>
         </property>
        </widget>
       </item>
@@ -163,25 +169,31 @@
       </item>
       <item row="9" column="0">
        <widget class="QLabel" name="steamIdInputBoxLabel">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
         <property name="font">
          <font>
           <bold>true</bold>
          </font>
         </property>
         <property name="text">
-         <string>Steam ID</string>
+         <string>Steam ID (coming soon)</string>
         </property>
        </widget>
       </item>
       <item row="15" column="1">
        <widget class="QCheckBox" name="enableExperimentscheckBox">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
         <property name="font">
          <font>
           <bold>true</bold>
          </font>
         </property>
         <property name="text">
-         <string>Enable Experiments</string>
+         <string>Enable Experiments (coming soon)</string>
         </property>
         <property name="icon">
          <iconset theme="QIcon::ThemeIcon::DialogWarning"/>
@@ -239,6 +251,9 @@
       </item>
       <item row="6" column="0" colspan="2">
        <widget class="QComboBox" name="themesComboBox">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
         <property name="whatsThis">
          <string>Set The App Thene</string>
         </property>
@@ -287,12 +302,16 @@
          </font>
         </property>
         <property name="text">
-         <string>Settings (Experimental GUI)</string>
+         <string>Settings </string>
         </property>
        </widget>
       </item>
       <item row="10" column="0" colspan="2">
-       <widget class="QLineEdit" name="steamIdInputBox"/>
+       <widget class="QLineEdit" name="steamIdInputBox">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+       </widget>
       </item>
      </layout>
     </widget>

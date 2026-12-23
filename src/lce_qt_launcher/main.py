@@ -22,8 +22,8 @@ along with this program. If not, see https://www.gnu.org/licenses/.
 # nuitka-project-if: {OS} == "Windows":
 #   nuitka-project: --windows-icon-from-ico=assets/app.ico
 #   nuitka-project: --windows-product-name=LCE-Qt-Launcher
-#   nuitka-project: --product-version="0.0.21.5"
-#   nuitka-project: --file-version="0.0.21.5"
+#   nuitka-project: --product-version="0.1.0.0"
+#   nuitka-project: --file-version="0.1.0.0"
 #   nuitka-project: --file-description="LCE Qt Launcher Alpha"
 #   nuitka-project: --copyright="Copyleft Xgui4 2026 (GPLv3)"
 
@@ -58,7 +58,7 @@ def main() -> None:
     appContext: AppContext = AppContext(appData)
     sys_man: SystemManager = appContext.sys_man
 
-    if "--disable-system-qt-plugins" not in sys.argv:
+    if "--no-system-qt-plugins" not in sys.argv:
         sys_man.adapt_qt_system_theme()
 
     userPref: UserPref = appContext.userPref

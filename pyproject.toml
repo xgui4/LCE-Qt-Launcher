@@ -7,7 +7,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "LCE-Qt-Launcher"
-version = "0.0.21a5"
+version = "0.1.0a0"
 description = "A free cross-platform custom Minecraft LCE launcher, written with PySide6 (Qt6 for Python).."
 requires-python = ">3.10, <3.13"
 license = "GPL-3.0-or-later"
@@ -15,24 +15,25 @@ readme = "readme.md"
 license-files = [ "license.md" ] 
 
 dependencies = [
-    "PySide6<=6.11.1; sys_platform == 'win32' or sys_platform == 'linux' or sys_platform == 'darwin'",
-    "platformdirs<=4.10.0",
-    "hatch<=1.17.0",
-    "rich<=15.0.0", 
-    "vdf<=3.4",
-    "patchelf<=0.17.2.4; sys_platform == 'linux'",
-    "Nuitka<=4.1.3",
+    "PySide6; sys_platform == 'win32' or sys_platform == 'linux' or sys_platform == 'darwin'",
+    "platformdirs",
+    "hatch",
+    "rich", 
+    "vdf",
+    "patchelf; sys_platform == 'linux'",
+    "Nuitka",
 ]
 
 [dependency-groups]
 dev = [
-    "pyproject-appimage>=4.2; sys_platform == 'linux'",
+    "pyproject-appimage>=4.3; sys_platform == 'linux'",
 ]
 
 [project.scripts]
 lce-qt-launcher = "lce_qt_launcher.main:main"
 lce-mod-manager = "lce_qt_launcher.managers.mod_manager:main"
 lce-steam-manager = "lce_qt_launcher.managers.steam_manager:main"
+setup = "lce_qt_launcher.setup:main"
 
 [project.urls]
 Repository = "https://github.com/xgui4/LCE-QT-Launcher"

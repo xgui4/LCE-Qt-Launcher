@@ -22,6 +22,7 @@ from PySide6.QtWidgets import (
 )
 from PySide6.QtGui import QFontDatabase
 
+from lce_qt_launcher.models.pref import UserPref
 from lce_qt_launcher.views.setup_view import SetupView
 
 from lce_qt_launcher.models.app_data import AppData
@@ -38,11 +39,11 @@ def main():
     else:
         family = QFontDatabase.applicationFontFamilies(font_id)[0]
         app.setFont(family)
-    
-    appData = AppData()
-    
-    SetupView(appData)
 
+    appData = AppData()
+    userPref = UserPref()
+
+    SetupView(appData, userPref)
 
 if __name__ == "__main__":
     main()
