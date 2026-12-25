@@ -653,7 +653,7 @@
           <item row="1" column="0">
            <widget class="QLabel" name="label">
             <property name="text">
-             <string>Username (Java only)</string>
+             <string>Java Username</string>
             </property>
            </widget>
           </item>
@@ -762,7 +762,6 @@
     <property name="title">
      <string>Edit</string>
     </property>
-    <addaction name="actionDefault"/>
     <addaction name="separator"/>
     <addaction name="actionEnable_Experiments"/>
     <addaction name="actionSetting_3"/>
@@ -1102,7 +1101,7 @@
     <iconset theme="emblem-favorite"/>
    </property>
    <property name="text">
-    <string>Report a Bugs or Suggest a feature </string>
+    <string>Report a Bugs or Suggest a Feature </string>
    </property>
   </action>
   <action name="actionLCE_Hub_Workshop">

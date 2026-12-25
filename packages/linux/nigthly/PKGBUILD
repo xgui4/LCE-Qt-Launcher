@@ -1,6 +1,6 @@
 # Maintainer: Xgui4
 pkgname=lce-qt-launcher-git
-pkgver=nightly.r0.g92a92a0
+pkgver=nightly.r0.g1b2fad4
 pkgrel=1
 pkgdesc="A free cross-platform custom Minecraft LCE launcher, written with PySide6 (Qt6 for Python) (Nightly Build)."
 arch=('any')
