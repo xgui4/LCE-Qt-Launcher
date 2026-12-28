@@ -83,15 +83,16 @@
     "show-holiday_checkbox_label": "Afficher les vacances", 
     "enable-experiments_checkbox_label" : "Activer les expériences (à venir)",
 
-    "1-1": "Bonne année ! 🎇",
-    "2-14": "Bonne Saint-Valentin ! 💘",
-    "3-1": "Poisson d'avril 🐟",
-    "3-2": "Célébrons la Journée de sensibilisation à l'autisme aujourd'hui ! 🎉🌈♾️",
-    "3": "Joyeux mois de sensibilisation à l'autisme ! 🎉🌈♾️",
-    "4-4": "Journée Star Wars 🌟",
-    "4-17": "Anniversaire de Minecraft 🎂",
-    "10-31": "Halloween 🎃",
-    "12-24": "Veille de Noël 🎄",
-    "12-25": "Noël 🎅",
-    "12-31": "Veille du Nouvel An 🎆"
+    "new_year": "Bonne année ! 🎇",
+    "valentine": "Bonne Saint-Valentin ! 💘",
+    "april_fool": "Poisson d'avril 🐟",
+    "autism_acceptance_day": "Célébrons la Journée de sensibilisation à l'autisme aujourd'hui ! 🎉🌈♾️",
+    "autism_acceptance_month": "Joyeux mois de sensibilisation à l'autisme ! 🎉🌈♾️",
+    "june_holidays" : "Joyeux Mois des Fiertés 🏳️‍🌈 et Mois de la santé mentale des hommes :3",
+    "star_wars_day": "Journée Star Wars 🌟",
+    "minecraft_anniversary": "Anniversaire de Minecraft 🎂",
+    "halloween": "Halloween 🎃",
+    "xmas_eve": "Veille de Noël 🎄",
+    "xmas": "Noël 🎅",
+    "new_year_eve": "Veille du Nouvel An 🎆"
 }  

@@ -3,9 +3,7 @@ import platform
 from PySide6.QtWidgets import QDialog, QWidget
 
 from lce_qt_launcher import features
-
 from lce_qt_launcher.ui_about import Ui_AboutDialog
-
 from lce_qt_launcher import (
     app_name_str,
     version_str,

@@ -598,7 +598,7 @@ wheels = [
 
 [[package]]
 name = "lce-qt-launcher"
-version = "0.1.0a0"
+version = "0.1.0a1"
 source = { editable = "." }
 dependencies = [
     { name = "hatch" },
@@ -628,7 +628,7 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-dev = [{ name = "pyproject-appimage", marker = "sys_platform == 'linux'", specifier = ">=4.3" }]
+dev = [{ name = "pyproject-appimage", marker = "sys_platform == 'linux'" }]
 
 [[package]]
 name = "markdown-it-py"

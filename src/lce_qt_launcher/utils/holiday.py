@@ -48,31 +48,18 @@ def monthEnumToStr(enum: MONTH) -> str:
 
 
 HOLIDAYS: dict[str, str] = {
-    f"{MONTH.JANUARY.value}-1": "Happy New Years Day! 🎇",
-    f"{MONTH.FEBRURAY.value}-14": "Happy Valentine Day! 💘",
-    f"{MONTH.APRIL.value}-1": "April Fool Day 🐟",
-    f"{MONTH.APRIL.value}-2": "Celebrate Autism Acceptance Day Today! 🎉🌈♾️",
-    f"{MONTH.APRIL.value}": "Happy Autism Acceptance Month! 🎉🌈♾️",
-    f"{MONTH.MAY.value}-4": "Star Wars Day 🌟",
-    f"{MONTH.MAY.value}-17": "Minecraft Anniversary 🎂",
-    f"{MONTH.OCTOBER.value}-31": "Halloween 🎃",
-    f"{MONTH.DECEMBER.value}-24": "Xmas Eve 🎄",
-    f"{MONTH.DECEMBER.value}-25": "Xmas 🎅",
-    f"{MONTH.DECEMBER.value}-31": "New Year Eve 🎆",
-}
-
-HOLIDAYS_FRENCH: dict[str, str] = {
-    f"{MONTH.JANUARY.value}-1": "Bonne année ! 🎇",
-    f"{MONTH.FEBRURAY.value}-14": "Bonne Saint-Valentin ! 💘",
-    f"{MONTH.APRIL.value}-1": "Poisson d'avril 🐟",
-    f"{MONTH.APRIL.value}-2": "Célébrons la Journée de sensibilisation à l'autisme aujourd'hui ! 🎉🌈♾️",
-    f"{MONTH.APRIL.value}": "Joyeux mois de sensibilisation à l'autisme ! 🎉🌈♾️",
-    f"{MONTH.MAY.value}-4": "Journée Star Wars 🌟",
-    f"{MONTH.MAY.value}-17": "Anniversaire de Minecraft 🎂",
-    f"{MONTH.OCTOBER.value}-31": "Halloween 🎃",
-    f"{MONTH.DECEMBER.value}-24": "Veille de Noël 🎄",
-    f"{MONTH.DECEMBER.value}-25": "Noël 🎅",
-    f"{MONTH.DECEMBER.value}-31": "Veille du Nouvel An 🎆",
+    f"{MONTH.JANUARY.value}-1": "new_year",
+    f"{MONTH.FEBRURAY.value}-14": "valentine",
+    f"{MONTH.APRIL.value}-1": "april_fool",
+    f"{MONTH.APRIL.value}-2": "autism_acceptance_day",
+    f"{MONTH.APRIL.value}": "autism_acceptance_day",
+    f"{MONTH.JUNE.value}": "june_holidays",
+    f"{MONTH.MAY.value}-4": "star_wars_day",
+    f"{MONTH.MAY.value}-17": "minecraft_anniversary",
+    f"{MONTH.OCTOBER.value}-31": "halloween",
+    f"{MONTH.DECEMBER.value}-24": "xmas_eve",
+    f"{MONTH.DECEMBER.value}-25": "xmas",
+    f"{MONTH.DECEMBER.value}-31": "new_year_eve",
 }
 
 NO_HOLIDAY = ""

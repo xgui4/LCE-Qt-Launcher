@@ -1,3 +1,5 @@
+# TODO : mettres les strings en dur , dans les fichiers de locales
+
 from PySide6.QtWidgets import (
     QApplication,
     QFileDialog,
@@ -74,6 +76,7 @@ class LauncherView(QMainWindow):
         skinUsername: str = appContext.username  # pyright: ignore[reportUnusedVariable] # disabled temporably  # noqa: F841
 
         STARTING_GAME_MSG: str = translator.translate("start_game_msg")
+        LCE_HUB_WORKSHOP: str = "https://lce-hub.github.io/piston/"
 
         def generateInstanceFromForm() -> None:
             instanceManager.instance = features.new_instance_from_form(self)  # type: ignore
@@ -140,8 +143,8 @@ class LauncherView(QMainWindow):
                 os.path.join(appData.appDataDirs[0], "instances")
             )
 
-        def openWorkshopCommand() -> None:
-            features.show_webbrowser(self, "https://lce-hub.github.io/piston/")
+        def openWorkshopCommand() -> None: 
+            features.show_webbrowser(self, LCE_HUB_WORKSHOP)
 
         def openAppRootCommand() -> None:
             systemManager.open_url_with_system(appData.projectRootDir)
@@ -252,6 +255,11 @@ class LauncherView(QMainWindow):
 
         systemManager: SystemManager = appContext.sys_man
 
+        self.ui.menuFile.setTitle(translator.translate("file_action_label"))
+        self.ui.menuEdit.setTitle(translator.translate("edit_action_label"))
+        self.ui.menuFolders.setTitle(translator.translate("folders_action_label"))
+        self.ui.menuGenerate_New_Instance.setTitle("")
+
         self.ui.progressLabel.setVisible(False)
         self.ui.progressBar.setVisible(False)
         self.ui.downloadFromLabel.setVisible(False)
@@ -299,7 +307,7 @@ class LauncherView(QMainWindow):
         self.ui.actionApp_Root.triggered.connect(openAppRootCommand)
 
         self.ui.actionConfigPath.triggered.connect(openAppConfigCommand)
-        # Action for opening configuration is temporaly disabled until it is fixed
+        # HACK Action for opening configuration is temporaly disabled until it is fixed
         self.ui.actionConfigPath.setEnabled(False)
         self.ui.actionConfigPath.setText("Configuration (Broken)")
 
@@ -309,6 +317,7 @@ class LauncherView(QMainWindow):
 
         self.ui.changeSkinButton.clicked.connect(changeTheSkinCommand)
 
+        # TODO : fix and made the download skin option
         self.ui.downloadSkinButton.setEnabled(False)
         self.ui.downloadFromLabel.setText("Download Skin (Coming Soon)")
 
@@ -321,7 +330,7 @@ class LauncherView(QMainWindow):
         self.ui.statusbar.addWidget(self.usernameLabel)
 
         if appContext.showHolidayEnabled:
-            holyday_label: QLabel = QLabel(holiday.get_holiday())
+            holyday_label: QLabel = QLabel(translator.translate(holiday.get_holiday()))
             self.ui.statusbar.addWidget(holyday_label)
 
         self.loadInstanceInForm(instanceManager, appContext)

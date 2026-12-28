@@ -15,13 +15,14 @@ MENU_STR = """
 4. [bold red] exit [/bold red]
 """
 
+# TODO : put thoses string in the locale files
 WARNING_LABEL = "CLI mode is currently untested and might be working correctly and will be reworked soon."
 INCORRECT_CHOICE_LABEL = "Incorrect Choice! Please select from 0 to 4"
 CHOOSE_CHOICE_LABEL = "Choose a option between 0 and 3 : \n"
 OUT_OF_RANGE_ERROR_LABEL = "Invalid choice: Number is out of range."
 INORRECT_NUMBER_VALUE_LABEL = "Invalid input: Please enter a valid integer."
 CHOOSE_INST_LABEL = "Choose a instance to select : \n"
-MARKETPLACE_LINK = "https://lce-hub.github.io/piston/"
+MARKETPLACE_LINK = "https://lcehub.org/piston/"
 SUCESS_SELECTING = "Successfully selected:"
 
 OPTIONS: dict[str, str] = {

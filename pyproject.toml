@@ -7,7 +7,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "LCE-Qt-Launcher"
-version = "0.1.0a0"
+version = "0.1.0a1"
 description = "A free cross-platform custom Minecraft LCE launcher, written with PySide6 (Qt6 for Python).."
 requires-python = ">3.10, <3.13"
 license = "GPL-3.0-or-later"
@@ -26,7 +26,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "pyproject-appimage>=4.3; sys_platform == 'linux'",
+    "pyproject-appimage; sys_platform == 'linux'",
 ]
 
 [project.scripts]

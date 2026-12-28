@@ -30,6 +30,7 @@ def clone_repo(repo_url: str, path: str, appData: AppData) -> None:
         path (str): _description_
         appData (AppData): _description_
     """
+    # FIXME :  fix the commented code or remove it
     # if verify_git_installation("git --version"):
     # subprocess.run(["git", "clone", repo_url, path], cwd=appData.appDataDirs[0])
     subprocess.run(["git", "clone", repo_url, path], cwd=appData.appDataDirs[0])

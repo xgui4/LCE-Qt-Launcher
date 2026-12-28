@@ -83,15 +83,16 @@
     "show-holiday_checkbox_label" : "Show Holiday",
     "enable-experiments_checkbox_label" : "Enable Experiments (coming soon)",
  
-    "1-1": "Happy New Years Day! 🎇",
-    "2-14": "Happy Valentine Day! 💘",
-    "3-1": "April Fool Day 🐟",
-    "3-2": "Celebrate Autism Acceptance Day Today! 🎉🌈♾️",
-    "3": "Happy Autism Acceptance Month! 🎉🌈♾️",
-    "4-4": "Star Wars Day 🌟",
-    "4-17": "Minecraft Anniversary 🎂",
-    "10-31": "Halloween 🎃",
-    "12-24": "Xmas Eve 🎄",
-    "12-25": "Xmas 🎅",
-    "12-31": "New Year Eve 🎆"
+    "new_year": "Happy New Years Day! 🎇",
+    "valentine": "Happy Valentine Day! 💘",
+    "april_fool": "April Fool Day 🐟",
+    "autism_acceptance_day": "Celebrate Autism Acceptance Day Today! 🎉🌈♾️",
+    "autism_acceptance_month": "Happy Autism Acceptance Month! 🎉🌈♾️",
+    "june_holidays" : "Happy Pride Month 🏳️‍🌈 and Men Mental Health Month :3",
+    "star_wars_day": "Star Wars Day 🌟",
+    "minecraft_anniversary": "Minecraft Anniversary 🎂",
+    "halloween": "Halloween 🎃",
+    "xmas_eve": "Xmas Eve 🎄",
+    "xmas": "Xmas 🎅",
+    "new_year_eve": "New Year Eve 🎆"
 }
