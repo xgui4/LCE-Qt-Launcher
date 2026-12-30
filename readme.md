@@ -33,6 +33,7 @@ A free cross-platform custom Minecraft LCE launcher, written with PySide6 (Qt6 f
 
 - Command Line interface (CLI)
 - Multiple Instances support
+- DLC, Skin importer
 - Marketplaces :
   - [LCE Hub Emeralds Launcher Workshop](https://github.com/LCE-Hub/piston)
 - in-app news for the instances
@@ -57,18 +58,15 @@ A free cross-platform custom Minecraft LCE launcher, written with PySide6 (Qt6 f
 
 ## Work in progress features
 
-- Skin support
 - Experimental FreeBSD and Nix/NixOS support
 - Flatpak support
 - Localisations support
 
 ## Future features/planning features
 
-- Separe the data into each own repository (lce-qt-launcher-data)
 - My own versions/instance store
 - Better stores UI/Mecanism
 - Support for more community tools
-- NeoLegacy DLC support
 - Better News UI/Mecanism
 - Accessibility
 

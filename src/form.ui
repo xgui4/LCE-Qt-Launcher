@@ -67,7 +67,7 @@
        <enum>QTabWidget::TabShape::Rounded</enum>
       </property>
       <property name="currentIndex">
-       <number>0</number>
+       <number>2</number>
       </property>
       <property name="usesScrollButtons">
        <bool>false</bool>
@@ -625,8 +625,7 @@
       </widget>
       <widget class="QWidget" name="skin">
        <attribute name="icon">
-        <iconset resource="../res.qrc">
-         <normaloff>:/assets/360Revived.png</normaloff>:/assets/360Revived.png</iconset>
+        <iconset theme="QIcon::ThemeIcon::UserAvailable"/>
        </attribute>
        <attribute name="title">
         <string>Skin</string>
@@ -1148,7 +1147,7 @@
   </action>
   <action name="actionLoadDefaultInstance">
    <property name="icon">
-    <iconset resource="../res.qrc">
+    <iconset>
      <normaloff>:/assets/neoLegacy.png</normaloff>:/assets/neoLegacy.png</iconset>
    </property>
    <property name="text">
@@ -1157,7 +1156,7 @@
   </action>
   <action name="actionLoadmclceInstance">
    <property name="icon">
-    <iconset resource="../res.qrc">
+    <iconset>
      <normaloff>:/assets/mclce-ico.png</normaloff>:/assets/mclce-ico.png</iconset>
    </property>
    <property name="text">
@@ -1166,7 +1165,7 @@
   </action>
   <action name="actionLoadRevelationsInstance">
    <property name="icon">
-    <iconset resource="../res.qrc">
+    <iconset>
      <normaloff>:/assets/Revelation.jpg</normaloff>:/assets/Revelation.jpg</iconset>
    </property>
    <property name="text">
@@ -1178,7 +1177,7 @@
     <bool>false</bool>
    </property>
    <property name="icon">
-    <iconset resource="../res.qrc">
+    <iconset>
      <normaloff>:/assets/portable-lce.png</normaloff>:/assets/portable-lce.png</iconset>
    </property>
    <property name="text">
@@ -1187,7 +1186,7 @@
   </action>
   <action name="actionLoadAetherInstance">
    <property name="icon">
-    <iconset resource="../res.qrc">
+    <iconset>
      <normaloff>:/assets/aether.png</normaloff>:/assets/aether.png</iconset>
    </property>
    <property name="text">

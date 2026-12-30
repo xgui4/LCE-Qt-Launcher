@@ -26,14 +26,18 @@ from zipfile import ZipFile, BadZipFile
 
 DLC_LOCATION: str = os.path.join("Windows64Media", "DLC")
 WORLD_LOCATION: str = os.path.join("Windows64", "GameHDD")
-MOD_LOCATION: str = os.path.join("Windows64", "Media")
+CLASSIC_MOD_LOCATION: str = os.path.join("Windows64", "Media")
+C4J_MOD_LOCATION: str = os.path.join("Common", "Media")
+CONTENT_MOD_LOCATION: str = os.path.join("mods")
 CUSTOM_SKIN_LOCATION: str = os.path.join("Common", "res", "mob")
 
 
 class ContentType(StrEnum):
     DLC = DLC_LOCATION
     WORLD = WORLD_LOCATION
-    MOD = MOD_LOCATION
+    CLASSIC_MOD = CLASSIC_MOD_LOCATION
+    C4J_MOD = C4J_MOD_LOCATION
+    CONTENT_MOD = CONTENT_MOD_LOCATION
     CUSTOM_SKIN = CUSTOM_SKIN_LOCATION
     NONE = "0"
 
@@ -45,8 +49,12 @@ def from_str_to_enum(string: str) -> ContentType:
             return ContentType.DLC
         case "World":
             return ContentType.WORLD
-        case "Mod":
-            return ContentType.MOD
+        case "Classic Mod":
+            return ContentType.CLASSIC_MOD
+        case "4JCraft Mod":
+            return ContentType.C4J_MOD
+        case "Content Mod":
+            return ContentType.CONTENT_MOD
         case "Default Skin":
             return ContentType.CUSTOM_SKIN
         case "None":
@@ -170,9 +178,11 @@ def main():
             print(r"""
             1. Install Maps/World
             2. Install DLC
-            3. Install Mods
-            4. Install Custom Skin
-            5. Cancel 
+            3. Install Classic Mods
+            4. Install 4JCraft Mod 
+            5. Install Content Mods
+            6. Install Custom Skin
+            7. Cancel 
             """)
 
             user_input = input("Choose a option")
@@ -182,8 +192,12 @@ def main():
             if user_input == "2":
                 contentTypeEnum = ContentType.DLC
             if user_input == "3":
-                contentTypeEnum = ContentType.MOD
+                contentTypeEnum = ContentType.CLASSIC_MOD
             if user_input == "4":
+                contentTypeEnum = ContentType.C4J_MOD
+            if user_input == "5":
+                contentTypeEnum = ContentType.CONTENT_MOD
+            if user_input == "6":
                 contentTypeEnum = ContentType.CUSTOM_SKIN
             else:
                 exit("Operation Canceled")
@@ -192,8 +206,12 @@ def main():
             contentTypeEnum = ContentType.DLC
         if contentType == "World":
             contentTypeEnum = ContentType.WORLD
-        if contentType == "Mod":
-            contentTypeEnum = ContentType.MOD
+        if contentType == "Classic Mod":
+            contentTypeEnum = ContentType.CLASSIC_MOD
+        if contentType == "4JCraft Mod":
+            contentTypeEnum = ContentType.C4J_MOD
+        if contentType == "Content Mod":
+            contentTypeEnum = ContentType.CONTENT_MOD
         if contentType == "Custom Skin":
             contentTypeEnum = ContentType.CUSTOM_SKIN
         else:
@@ -213,9 +231,11 @@ def main():
         print(r"""
         1. Install Maps/World
         2. Install DLC
-        3. Install Mods
-        4. Install Custom Skin
-        5. Cancel 
+        3. Install Classic Mods
+        4. Install 4JCraft Mods
+        5. Install Content Mods
+        6. Install Custom Skin
+        7. Cancel 
         """)
 
         user_input = input("Choose a option")
@@ -225,8 +245,12 @@ def main():
         if user_input == "2":
             contentTypeEnum = ContentType.DLC
         if user_input == "3":
-            contentTypeEnum = ContentType.MOD
+            contentTypeEnum = ContentType.CLASSIC_MOD
         if user_input == "4":
+            contentTypeEnum = ContentType.C4J_MOD
+        if user_input == "5":
+            contentTypeEnum = ContentType.CONTENT_MOD
+        if user_input == "6":
             contentTypeEnum = ContentType.CUSTOM_SKIN
         else:
             exit("Operation Canceled")

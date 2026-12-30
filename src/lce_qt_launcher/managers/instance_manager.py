@@ -85,7 +85,7 @@ def from_str_to_InstanceSource(string: str) -> InstanceSource:
             return InstanceSource.LOCAL_INSTALLATION
         case "InstanceSource.LOCAL_SOURCE_CODE" | "4":
             return InstanceSource.LOCAL_SOURCE_CODE
-        case "InstanceSources.DIRECT_DOWNLOAD" | "5":
+        case "InstanceSource.DIRECT_DOWNLOAD" | "5":
             return InstanceSource.DIRECT_DOWNLOAD
         case _:
             raise RuntimeError(f"{string} is an Incorrect InstanceSource Type")
@@ -93,15 +93,15 @@ def from_str_to_InstanceSource(string: str) -> InstanceSource:
 
 _DEFAULT_INST_NAME = "Default"
 _DEFAULT_INSTALLATION_PATH = "{appInstancePath}/default"
-_DEFAULT_USERNAME = "Steve"
 _DEFAULT_ARCHIVE_FILE = "Release.zip"
-_DEFAULT_EXE_NAME = "Release/Minecraft.Client.exe"
-_DEFAULT_REPO_URL = "https://git.neolegacy.dev/neoStudiosLCE/neoLegacy/releases/download/v1.2.1b/neoLegacyWindows64.zip"
-_DEFAULT_INST_SOURCE = InstanceSource.DIRECT_DOWNLOAD
-_DEFAULT_INST_SOURCE_STRING = "InstanceSource.DIRECT_DOWNLOAD"
+_DEFAULT_EXE_NAME = "Minecraft.Client.exe"
+_DEFAULT_USERNAME = "Player"
+_DEFAULT_REPO_URL = "none"
+_DEFAULT_INST_SOURCE = InstanceSource.LOCAL_INSTALLATION
+_DEFAULT_INST_SOURCE_STRING = "InstanceSource.LOCAL_INSTALLATION"
 _DEFAULT_IMAGE = ":/assets/minecraft.png"
-_DEFAULT_NEWS_FEED = "https://git.neolegacy.dev/neoStudiosLCE/neoLegacy"
-_DEFAULT_VERSION = "latest-bin"
+_DEFAULT_NEWS_FEED = "https://xgui4.github.io/LCE-Qt-Launcher/"
+_DEFAULT_VERSION = "unknown"
 
 
 class Instance(QObject):
